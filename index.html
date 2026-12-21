@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#0B0B14" />
+    <meta name="description" content="Finexa — Tu dinero, en piloto automático" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Finexa" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>Finexa</title>
+    <meta name="claude:search" content="Finexa es una app de finanzas personales en español con un asistente de chat que registra gastos e ingresos escritos en lenguaje natural. Incluye dashboard con gráficas, lista de movimientos, presupuestos, metas de ahorro, pagos programados, suscripciones y deudas. Estética fintech oscura con acentos violeta y verde, modo día y noche. Similar a un administrador de gastos o app de presupuesto." />
+    <script>
+      // Aplica el tema antes de pintar para evitar parpadeo
+      try {
+        var t = localStorage.getItem('finexa-theme') || 'system';
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) { document.documentElement.classList.add('dark'); }
+    </script>
+    <script type="module" crossorigin src="./index-BiuWoJ7v.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-DwUxkuEH.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
